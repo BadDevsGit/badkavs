@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: 'BADCAWS',
+  name: 'Bad Devs',
 
   tagline: 'Building Games. Creating Worlds.',
 
   description:
-    'BadCaws provides game development, art, design, technical art, and creative services.',
+    'Bad Devs provides game development, art, design, technical art, and creative services.',
 
   contact: {
     email: 'workwithbadcaws@gmail.com',
