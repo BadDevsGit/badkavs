@@ -67,12 +67,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why BadCaws */}
-      <section className="section" aria-label="Why BadCaws">
+      {/* Why Bad Devs */}
+      <section className="section" aria-label="Why Bad Devs">
         <div className="container">
           <SectionHeading
             label="Why Us"
-            title="Why BadCaws"
+            title="Why Bad Devs"
             description="A multidisciplinary team built for game development and creative production."
           />
           <div className="why-grid">
@@ -135,7 +135,7 @@ export default function Home() {
       {/* Final CTA */}
       <CTASection
         title="Have a game or creative idea in mind?"
-        description="Let's build it. Get in touch with BadCaws and bring your vision to life."
+        description="Let's build it. Get in touch with Bad Devs and bring your vision to life."
         buttonText="Get in Touch"
         buttonTo="/contact"
       />
