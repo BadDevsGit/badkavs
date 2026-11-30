@@ -7,7 +7,7 @@ export const siteConfig = {
     'BadDevs provides game development, art, design, technical art, and creative services.',
 
   contact: {
-    email: 'workwithbadcaws@gmail.com',
+    email: 'workwithbaddevs@gmail.com',
     instagram: 'YOUR_INSTAGRAM_URL_HERE',
     linkedin: 'YOUR_LINKEDIN_URL_HERE',
   },
