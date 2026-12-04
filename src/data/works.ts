@@ -1,6 +1,7 @@
 import roadToNinjaImg from '@/assets/projects/road-to-ninja.png';
 import uiImg from '@/assets/projects/ui-unwanted-internship.png';
 import magnetManiacImg from '@/assets/projects/magnet-maniac.png';
+import buildYourWayImg from '@/assets/projects/build-your-way.webp';
 import bakersEditionImg from '@/assets/projects/2048-bakers-edition.png';
 import escSimImg from '@/assets/projects/esc-sim.png';
 import faceitImg from '@/assets/projects/faceit.jpg';
@@ -94,6 +95,7 @@ export const works: Work[] = [
       'A creative game project centered around building your own way forward.',
     category: 'projects',
     tags: ['Game', 'Building'],
+    image: buildYourWayImg,
     link: 'https://saibharath2006.itch.io/build-your-way',
     linkLabel: 'Play on itch.io',
   },
