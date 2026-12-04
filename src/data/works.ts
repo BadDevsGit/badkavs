@@ -88,6 +88,16 @@ export const works: Work[] = [
     linkLabel: 'Play on itch.io',
   },
   {
+    id: 'build-your-way',
+    title: 'Build Your Way',
+    description:
+      'A creative game project centered around building your own way forward.',
+    category: 'projects',
+    tags: ['Game', 'Building'],
+    link: 'https://saibharath2006.itch.io/build-your-way',
+    linkLabel: 'Play on itch.io',
+  },
+  {
     id: 'faceit',
     title: 'FACEit',
     description:
