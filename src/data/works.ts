@@ -146,6 +146,15 @@ export const works: Work[] = [
     linkLabel: 'View on itch.io',
   },
   {
+    id: 'whimsical-roguelike-art-pack',
+    title: 'Whimsical Roguelike Art Pack',
+    description:
+      'A colourful collection of hand-drawn 2D characters, enemies, and playful props created for a top-down roguelike game, including environmental pieces and interactive objects.',
+    category: 'art-props',
+    tags: ['2D Art', 'Top-Down', 'Roguelike', 'Characters', 'Game Props'],
+    image: "/images/Harsha's%20Assets.png",
+  },
+  {
     id: 'hard-surface-mech-props',
     title: 'Sci-Fi Hard Surface & Mech Props',
     description:
