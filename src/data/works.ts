@@ -8,6 +8,7 @@ import faceitImg from '@/assets/projects/faceit.jpg';
 import pixelAdventureVideo from '@/assets/projects/pixel-adventure.webm';
 import modularBuildingKitImg from '@/assets/projects/modular-building-kit.png';
 import whimsicalRoguelikeArtImg from '@/assets/projects/whimsical-roguelike-art-pack.png';
+import buildYourWaySpritesImg from '@/assets/projects/build-your-way-sprites.png';
 import advanceOutlineShaderImg from '@/assets/projects/advance-outline-shader.png';
 
 export type WorkCategory = 'projects' | 'art-props' | 'environments' | 'ui';
@@ -154,6 +155,15 @@ export const works: Work[] = [
     category: 'art-props',
     tags: ['2D Art', 'Top-Down', 'Roguelike', 'Characters', 'Game Props'],
     image: whimsicalRoguelikeArtImg,
+  },
+  {
+    id: 'build-your-way-pixel-art-sprites',
+    title: 'Build Your Way – Pixel Art Sprite Collection',
+    description:
+      'A pixel-art sprite collection featuring character idle and walking animation frames, expressive emotional states, and interactive elements including a golden key and platform tile. Created for the Build Your Way game.',
+    category: 'art-props',
+    tags: ['Pixel Art', 'Sprite Sheet', 'Character Animation', 'Game Assets', '2D Art'],
+    image: buildYourWaySpritesImg,
   },
   {
     id: 'hard-surface-mech-props',
