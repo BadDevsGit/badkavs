@@ -7,6 +7,7 @@ import escSimImg from '@/assets/projects/esc-sim.png';
 import faceitImg from '@/assets/projects/faceit.jpg';
 import pixelAdventureVideo from '@/assets/projects/pixel-adventure.webm';
 import modularBuildingKitImg from '@/assets/projects/modular-building-kit.png';
+import scifiFacilityAssetsImg from '@/assets/projects/scifi-facility-assets.jpg';
 import whimsicalRoguelikeArtImg from '@/assets/projects/whimsical-roguelike-art-pack.png';
 import buildYourWaySpritesImg from '@/assets/projects/build-your-way-sprites.png';
 import advanceOutlineShaderImg from '@/assets/projects/advance-outline-shader.png';
@@ -164,6 +165,15 @@ export const works: Work[] = [
     category: 'art-props',
     tags: ['Pixel Art', 'Sprite Sheet', 'Character Animation', 'Game Assets', '2D Art'],
     image: buildYourWaySpritesImg,
+  },
+  {
+    id: 'scifi-facility-asset-kit',
+    title: 'Sci-Fi Facility – 3D Asset Collection',
+    description:
+      'A collection of dark, industrial sci-fi environment assets, featuring modular structural pieces, illuminated panels and fixtures, technical props, pipe sections, and a circular platform. Designed to help build a cohesive futuristic facility scene.',
+    category: 'art-props',
+    tags: ['3D Assets', 'Sci-Fi', 'Environment Props', 'Modular Kit', 'Hard Surface'],
+    image: scifiFacilityAssetsImg,
   },
   {
     id: 'hard-surface-mech-props',
