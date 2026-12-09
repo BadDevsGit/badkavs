@@ -1,5 +1,6 @@
 import roadToNinjaImg from '@/assets/projects/road-to-ninja.png';
 import uiImg from '@/assets/projects/ui-unwanted-internship.png';
+import futureTownshipUiImg from '@/assets/projects/future-township-ui.png';
 import magnetManiacImg from '@/assets/projects/magnet-maniac.png';
 import buildYourWayImg from '@/assets/projects/build-your-way.png';
 import bakersEditionImg from '@/assets/projects/2048-bakers-edition.png';
@@ -211,6 +212,17 @@ export const works: Work[] = [
   },
 
   // ── 4. UI ─────────────────────────────────────────────────────────
+  {
+    id: 'future-township-sci-fi-city-builder-ui',
+    title: 'Future Township – Sci-Fi City Builder UI',
+    description:
+      'A futuristic interface concept created for Future City, featuring inventory, factory, and farming panels alongside Units, Builds, Farms, and Decors navigation. The layout maps item slots, required materials, crop planting costs, and hover-based item details into a cohesive sci-fi management UI.',
+    category: 'ui',
+    tags: ['Game UI', 'City Builder', 'Sci-Fi Interface', 'Inventory System', 'UI/UX Design', 'Simulation'],
+    image: futureTownshipUiImg,
+    link: 'https://itiskiruhere.itch.io/future-city',
+    linkLabel: 'View Future City',
+  },
   {
     id: 'game-hud-dashboard',
     title: 'Tactical Game HUD & In-Game Overlay',
