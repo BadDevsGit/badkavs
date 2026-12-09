@@ -1,5 +1,5 @@
-import { useState, useRef, useCallback } from 'react';
-import { ChevronLeft, ChevronRight, ExternalLink, Gamepad2, Palette, Mountain, Layout } from 'lucide-react';
+import { useState, useRef, useCallback, useEffect } from 'react';
+import { ChevronLeft, ChevronRight, ExternalLink, Gamepad2, Palette, Mountain, Layout, X } from 'lucide-react';
 import type { Work } from '@/data/works';
 
 interface CoverFlowCarouselProps {
@@ -9,7 +9,17 @@ interface CoverFlowCarouselProps {
 
 export default function CoverFlowCarousel({ items, sectionId }: CoverFlowCarouselProps) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
   const touchStartX = useRef<number | null>(null);
+
+  useEffect(() => {
+    if (!lightboxOpen) return;
+    const handleEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setLightboxOpen(false);
+    };
+    document.addEventListener('keydown', handleEscape);
+    return () => document.removeEventListener('keydown', handleEscape);
+  }, [lightboxOpen]);
 
   const total = items.length;
 
@@ -132,12 +142,20 @@ export default function CoverFlowCarousel({ items, sectionId }: CoverFlowCarouse
                       poster={item.image}
                     />
                   ) : item.image ? (
-                    <img
-                      src={item.image}
-                      alt={item.title}
-                      className="coverflow-card__media"
-                      loading="lazy"
-                    />
+                    <button
+                      type="button"
+                      className="coverflow-card__image-trigger"
+                      onClick={() => isCenter && setLightboxOpen(true)}
+                      aria-label={`Expand image: ${item.title}`}
+                      tabIndex={isCenter ? 0 : -1}
+                    >
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        className="coverflow-card__media"
+                        loading="lazy"
+                      />
+                    </button>
                   ) : (
                     <div className="coverflow-card__placeholder">
                       {item.category === 'projects' ? (
@@ -181,6 +199,29 @@ export default function CoverFlowCarousel({ items, sectionId }: CoverFlowCarouse
           <ChevronRight size={24} />
         </button>
       </div>
+
+      {lightboxOpen && activeWork?.image && (
+        <div
+          className="works-lightbox"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Expanded image: ${activeWork.title}`}
+          onClick={() => setLightboxOpen(false)}
+        >
+          <button
+            type="button"
+            className="works-lightbox__close"
+            onClick={() => setLightboxOpen(false)}
+            aria-label="Close expanded image"
+          >
+            <X size={24} />
+          </button>
+          <div className="works-lightbox__content" onClick={(event) => event.stopPropagation()}>
+            <img src={activeWork.image} alt={activeWork.title} className="works-lightbox__image" />
+            <p className="works-lightbox__caption">{activeWork.title}</p>
+          </div>
+        </div>
+      )}
 
       {/* Pagination dots & counter */}
       <div className="coverflow-controls">
